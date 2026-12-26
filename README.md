@@ -4,15 +4,18 @@
 
 A local-first Android photo and video cleaner built with **Flutter**, **Dart**, **Material 3**, **Riverpod**, **GoRouter**, **PhotoManager**, **Video Player**, **SQLite (`sqflite`)**, and **native Android MediaStore integration**.
 
+- **Official Website**: https://swipeclean-website-roan.vercel.app
+- **Latest APK Release (`v1.0.0`)**: https://github.com/SATADRU-07/SwipeClean/releases/tag/v1.0.0
+
 ## Key Features
 - **First-launch experience**: Animated splash screen, 4-slide onboarding, and real Android 13+/14+ granular & selected-media permissions.
-- **Home Dashboard**: Real device-wide storage (`StatFs`), accessible photo/video/screenshot counts, Smart Suggestions, 9+ cleaning categories, and SQLite Recent Activity.
+- **Home Dashboard**: Real device-wide storage (`StatFs`), accessible photo/video/screenshot counts, Smart Suggestions, 10 cleaning categories, and SQLite Recent Activity.
 - **Swipe Cleaner**: 4-direction gesture engine (Left: Queue delete, Right: Keep, Up: Favourite, Down: Skip) + Undo, photo pinch-to-zoom, explicit video playback controls, and session completion summary.
-- **Cleaning Modes, Filters & Albums**: Quick Clean, Photos, Videos, Screenshots, Large Files, Old Media, Downloads, and Albums with persistent album exclusions.
+- **Cleaning Modes, Filters & Albums**: Quick Clean, Photos, Videos, Screenshots, Large Files, Old Media, Downloads, and Albums with persistent album exclusions and sorting.
 - **Exact Duplicate Detection**: Two-stage on-device **SHA-256** content hashing (size grouping + streaming hash) cached in SQLite.
-- **Safe Deletion Queue**: Android system consent dialogs via `MediaStore.createDeleteRequest` and `MediaStore.createTrashRequest` (API 30+). Never deletes silently.
+- **Safe Deletion Queue**: One-tap batch deletion via Android's `MediaStore.createDeleteRequest` and `MediaStore.createTrashRequest` (API 30+). Never deletes silently.
 - **Analytics & History**: Real `fl_chart` media distribution donut chart, queued vs confirmed-deleted tracking, and filterable operation history.
-- **Settings & Adaptive Theme**: Midnight Blue + Electric Cyan identity supporting System / Dark / Light themes, haptics, swipe sensitivity, privacy info, and cache/review clearing.
+- **Settings & Adaptive Theme**: Sleek charcoal & warm-amber glassmorphism supporting System / Dark / Light themes, haptics, swipe sensitivity, and privacy controls.
 
 ## Privacy & Permissions
 - Zero login, zero accounts, zero backend, zero cloud uploads.
